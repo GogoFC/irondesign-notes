@@ -1,6 +1,5 @@
-# Obsidian local UI state
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+# Obsidian app settings - do not publish to GitHub
+.obsidian/
 
 # Obsidian trash
 .trash/
