@@ -1,0 +1,25 @@
+# Obsidian local UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian trash
+.trash/
+
+# Syncthing
+.stfolder
+.stignore
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.~lock.*
+*.bak
+*.crdownload
